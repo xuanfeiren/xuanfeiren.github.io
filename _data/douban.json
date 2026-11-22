@@ -1,5 +1,29 @@
 [
   {
+    "guid": "4784209592",
+    "name": "活着为了讲述",
+    "author": "[哥伦比亚] 加西亚·马尔克斯",
+    "link": "https://book.douban.com/subject/26657570/",
+    "category": "book",
+    "status": "reading",
+    "stars": 4,
+    "comment": "“他们当初都不热衷于政治，直到政治降临到每个人头上。”读到一半的时候我也因不明白各个党派在争什么，为每个名字对应的是谁而困惑，感觉到无聊，直到看到他们生活的首都发生暴乱，同样困惑的他们真的无法躲过所处的时代而偏安一隅了。",
+    "cover": "/images/douban/book-26657570.jpg",
+    "date": "2026-11-22"
+  },
+  {
+    "guid": "4854011067",
+    "name": "爱乐之城",
+    "author": "",
+    "link": "https://movie.douban.com/subject/25934014/",
+    "category": "movie",
+    "status": "watched",
+    "stars": 5,
+    "comment": "歌很好听。太美国的片子，LA的高速、天文台、好莱坞，都是熟悉的场景。",
+    "cover": "/images/douban/movie-25934014.jpg",
+    "date": "2026-11-22"
+  },
+  {
     "guid": "4959398019",
     "name": "精英的傲慢",
     "author": "[美]迈克尔·桑德尔",
@@ -706,18 +730,6 @@
     "comment": "前半部分有关集中营生活的自传更有吸引力，后半部分讲来讲去感觉说的都差不多。全书最核心的一句话刚打开就看到了，“一些不可控的力量可能会拿走你的很多东西，但它唯一无法剥夺的是你自主选择如何应对不同处境的自由。”\n\n后半部分只对一个小方法有些感触，就是不要对想达到的目标产生很强烈的意愿，有时要朝着相反的方向走，比如失眠者不该一直想着入睡，倒不如晚点再上床。",
     "cover": "/images/douban/book-5330333.jpg",
     "date": "2026-03-06"
-  },
-  {
-    "guid": "4784209592",
-    "name": "活着为了讲述",
-    "author": "[哥伦比亚] 加西亚·马尔克斯",
-    "link": "https://book.douban.com/subject/26657570/",
-    "category": "book",
-    "status": "want_to_read",
-    "stars": null,
-    "comment": "",
-    "cover": "/images/douban/book-26657570.jpg",
-    "date": "2026-03-02"
   },
   {
     "guid": "4742754901",
