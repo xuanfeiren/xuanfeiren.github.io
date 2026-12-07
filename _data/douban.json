@@ -1,5 +1,17 @@
 [
   {
+    "guid": "5007777089",
+    "name": "国家的视角",
+    "author": "[美] 詹姆斯·C.斯科特",
+    "link": "https://book.douban.com/subject/33380604/",
+    "category": "book",
+    "status": "reading",
+    "stars": null,
+    "comment": "我在想很多问题，似乎就要不断地找书去读。比如当人们抱怨某些制度导致自己的生存环境坏掉了的时候，是坚信着存在一种方法明显地更好吗？如果是的话，为什么当初的设计者没有想到？",
+    "cover": "/images/douban/book-33380604.jpg",
+    "date": "2026-12-07"
+  },
+  {
     "guid": "5002410721",
     "name": "情迷佛罗伦萨",
     "author": "(英)威廉·萨默塞特·毛姆",
@@ -1094,7 +1106,7 @@
   {
     "guid": "4726195415",
     "name": "21世纪资本论",
-    "author": "[法] 托马斯·皮凯蒂（Thomas Piketty）",
+    "author": "[法] 托马斯·皮凯蒂",
     "link": "https://book.douban.com/subject/25947310/",
     "category": "book",
     "status": "want_to_read",
