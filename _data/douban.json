@@ -1,5 +1,29 @@
 [
   {
+    "guid": "4758690179",
+    "name": "酒吧长谈",
+    "author": "[秘鲁] 马里奥·巴尔加斯·略萨",
+    "link": "https://book.douban.com/subject/34933180/",
+    "category": "book",
+    "status": "reading",
+    "stars": 5,
+    "comment": "太好看了",
+    "cover": "/images/douban/book-34933180.jpg",
+    "date": "2026-12-10"
+  },
+  {
+    "guid": "5009613998",
+    "name": "枪炮、病菌与钢铁",
+    "author": "[美] 贾雷德·戴蒙德",
+    "link": "https://book.douban.com/subject/1813841/",
+    "category": "book",
+    "status": "want_to_read",
+    "stars": null,
+    "comment": "",
+    "cover": "/images/douban/book-1813841.jpg",
+    "date": "2026-12-09"
+  },
+  {
     "guid": "5007777089",
     "name": "国家的视角",
     "author": "[美] 詹姆斯·C.斯科特",
@@ -886,18 +910,6 @@
     "comment": "",
     "cover": "/images/douban/movie-1295647.jpg",
     "date": "2026-02-11"
-  },
-  {
-    "guid": "4758690179",
-    "name": "酒吧长谈",
-    "author": "[秘鲁] 马里奥·巴尔加斯·略萨",
-    "link": "https://book.douban.com/subject/34933180/",
-    "category": "book",
-    "status": "want_to_read",
-    "stars": null,
-    "comment": "",
-    "cover": "/images/douban/book-34933180.jpg",
-    "date": "2026-02-01"
   },
   {
     "guid": "4723358951",
