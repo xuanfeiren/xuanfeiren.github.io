@@ -35,7 +35,9 @@ Reinforcement learning (RL), from its theoretical foundations to its empirical s
 
 ## Publications
 
-- **When Does Trajectory-Level Supervision Permit Efficient Offline Reinforcement Learning?** [[PDF](https://arxiv.org/pdf/2606.18531), [arXiv](https://arxiv.org/abs/2606.18531)] <br> **Xuanfei Ren**, Tengyang Xie <br> 
+- **When Does Trajectory-Level Supervision Permit Efficient Offline Reinforcement Learning?** [[PDF](https://arxiv.org/pdf/2606.18531), [arXiv](https://arxiv.org/abs/2606.18531)] <br> **Xuanfei Ren**, Tengyang Xie <br> International Conference on Learning Representations (ICLR) 2027
+
+- **ARTISAN: Unlocking LLM Kernel Optimization on Unfamiliar Hardware.** <br> Yufan Du, **Xuanfei Ren**, Shaojie Xiang, Jason Cong
 
 - **POLCA: Stochastic Generative Optimization with LLM.** [[PDF](https://arxiv.org/pdf/2603.14769), [arXiv](https://arxiv.org/abs/2603.14769), [code](https://github.com/rlx-lab/POLCA), [website](https://xuanfeiren.github.io/polca/)] <br> **Xuanfei Ren**, Allen Nie, Tengyang Xie, Ching-An Cheng <br> International Conference on Machine Learning (ICML) 2026
 
@@ -43,6 +45,8 @@ Reinforcement learning (RL), from its theoretical foundations to its empirical s
 
 
 ## Recent News
+
+- **[2026/12]** Our paper "[When Does Trajectory-Level Supervision Permit Efficient Offline Reinforcement Learning?](https://arxiv.org/abs/2606.18531)" gets accepted to **ICLR 2027**. Joint work with Prof. Tengyang Xie.
 
 - **[2026/05]** Joined the Neuron Science team at [Annapurna Labs](https://en.wikipedia.org/wiki/Annapurna_Labs) (AWS) as an Applied Scientist Intern, working on agentic kernel optimization for Trainium chips.
 
